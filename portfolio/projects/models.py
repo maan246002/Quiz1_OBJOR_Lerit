@@ -10,11 +10,11 @@ class Project(models.Model):
     def __str__(self):
         return str(self.project_name)
     
-class Personal_Information(models.Model):
+class Info(models.Model):
     first_name = models.CharField(max_length=100)
     middle_name = models.CharField(max_length=2)
     last_name = models.CharField(max_length=100)
-    summary = models.TextField
+    summary = models.TextField(max_length=100)
     contact_number = models.IntegerField
-    email = models.EmailField
-    address = models.TextField
+    email = models.EmailField(max_length=100)
+    address = models.TextField(max_length=100)
