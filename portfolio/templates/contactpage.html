@@ -35,9 +35,14 @@
             background-color: #111111;
         }
 
-        p {
-            float: center;
+        .contact {
             color: white;
+            padding: 25px;
+            margin: 50px;
+            float: center;
+            border-left-style: solid;
+            border-width: 5px;
+            border-color: #ffffff;
         }
     </style>
     <body>
@@ -47,7 +52,17 @@
             <li><a href="">home.</a></li>
         </ul>
 
-        <p>Contact me.</p>
+        <div class="contact">
+            {% for info in pi %}
+                {{ info.first_name }}<br>
+                {{ info.middle_name }}<br>
+                {{ info.last_name }}<br>
+                {{ info.summary }}<br>
+                {{ info.contact_number }}<br>
+                {{ info.email }}<br>
+                {{ info.address }}<br>
+            {% endfor %}
+        </div>
     </body>
 
 </html>
