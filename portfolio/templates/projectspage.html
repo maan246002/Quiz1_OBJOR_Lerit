@@ -47,7 +47,10 @@
             <li><a href="">home.</a></li>
         </ul>
 
-        <p>About me.</p>
+        {{ query }}
+        {% for project in query %}
+            {{ project.project_name }} <br>
+        {% endfor %}
     </body>
 
 </html>
